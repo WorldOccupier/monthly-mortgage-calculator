@@ -1,6 +1,6 @@
 # monthly-mortgage-calculator
 
-Run command using
+Run using
 ```
 go run .
 ```
